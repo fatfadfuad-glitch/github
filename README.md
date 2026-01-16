@@ -1,0 +1,2 @@
+# DeepAI Code Snippet
+A [project](https://livecodes.io/?x=https://github.com/fatfadfuad-glitch/github/tree/gh-pages/src) created by [fatfadfuad-glitch](https://github.com/fatfadfuad-glitch) on [LiveCodes](https://livecodes.io).
